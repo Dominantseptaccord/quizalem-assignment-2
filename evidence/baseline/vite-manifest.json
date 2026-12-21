@@ -1,0 +1,33 @@
+{
+  "index.html": {
+    "file": "assets/index-IYeoc4nr.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "css": [
+      "assets/index-CHx2mNJh.css"
+    ],
+    "assets": [
+      "assets/brand-CZaqLEPf.svg",
+      "assets/NotoSans-Regular-DuyeGPRW.ttf",
+      "assets/NotoSans-Bold-BQFlziyr.ttf",
+      "assets/Unbounded-BHPQLmif.ttf"
+    ]
+  },
+  "src/assets/NotoSans-Bold.ttf": {
+    "file": "assets/NotoSans-Bold-BQFlziyr.ttf",
+    "src": "src/assets/NotoSans-Bold.ttf"
+  },
+  "src/assets/NotoSans-Regular.ttf": {
+    "file": "assets/NotoSans-Regular-DuyeGPRW.ttf",
+    "src": "src/assets/NotoSans-Regular.ttf"
+  },
+  "src/assets/Unbounded.ttf": {
+    "file": "assets/Unbounded-BHPQLmif.ttf",
+    "src": "src/assets/Unbounded.ttf"
+  },
+  "src/assets/brand.svg": {
+    "file": "assets/brand-CZaqLEPf.svg",
+    "src": "src/assets/brand.svg"
+  }
+}

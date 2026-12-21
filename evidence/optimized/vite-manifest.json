@@ -1,0 +1,79 @@
+{
+  "_plus-DGEpcolC.js": {
+    "file": "assets/plus-DGEpcolC.js",
+    "name": "plus",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-C0nIuWyX.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/app/App.jsx",
+      "src/features/admin/Admin.jsx"
+    ],
+    "css": [
+      "assets/index-CDYKKxNu.css"
+    ],
+    "assets": [
+      "assets/brand-CZaqLEPf.svg",
+      "assets/NotoSans-Regular-BpLPvPGO.woff2",
+      "assets/NotoSans-Bold-kNaF1ahw.woff2",
+      "assets/Unbounded-BV-JXH6V.woff2"
+    ]
+  },
+  "src/app/App.jsx": {
+    "file": "assets/App-CLsBPv8Q.js",
+    "name": "App",
+    "src": "src/app/App.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_plus-DGEpcolC.js"
+    ],
+    "dynamicImports": [
+      "src/features/results/Results.jsx"
+    ]
+  },
+  "src/assets/NotoSans-Bold.woff2": {
+    "file": "assets/NotoSans-Bold-kNaF1ahw.woff2",
+    "src": "src/assets/NotoSans-Bold.woff2"
+  },
+  "src/assets/NotoSans-Regular.woff2": {
+    "file": "assets/NotoSans-Regular-BpLPvPGO.woff2",
+    "src": "src/assets/NotoSans-Regular.woff2"
+  },
+  "src/assets/Unbounded.woff2": {
+    "file": "assets/Unbounded-BV-JXH6V.woff2",
+    "src": "src/assets/Unbounded.woff2"
+  },
+  "src/assets/brand.svg": {
+    "file": "assets/brand-CZaqLEPf.svg",
+    "src": "src/assets/brand.svg"
+  },
+  "src/features/admin/Admin.jsx": {
+    "file": "assets/Admin-CP_5DPDn.js",
+    "name": "Admin",
+    "src": "src/features/admin/Admin.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_plus-DGEpcolC.js"
+    ]
+  },
+  "src/features/results/Results.jsx": {
+    "file": "assets/Results-DSsQCnr7.js",
+    "name": "Results",
+    "src": "src/features/results/Results.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/Results-EDjcuvri.css"
+    ]
+  }
+}

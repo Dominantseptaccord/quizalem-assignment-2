@@ -1,0 +1,8 @@
+# Six-minute defense
+
+1. **0:00–0:45** Sign in as Student and open Results. “QuizAlem now has a data-intensive Results page with five thousand synthetic attempts. Both versions use the same records and controls.”
+2. **0:45–1:40** Open the baseline. Show 5,000 attempts, type an attempt ID, sort by Highest score, and toggle Dataset notes. “The baseline renders every matching row. Even toggling a note that does not change the results creates new row elements.”
+3. **1:40–2:45** Open the optimized build. Scroll to the bottom and search QA-5000. “I keep all records available to search. The table renders a small moving window of rows and uses spacer heights to maintain the scroll range.” In the browser Console, show `document.querySelectorAll('[data-result-row]').length` in each build with filters cleared.
+4. **2:45–3:55** Open `src/features/results/Results.jsx` and `visibleRows.js`. “useMemo keeps the filtered list when its inputs are unchanged. memo lets the table and unchanged rows skip work. useCallback gives the memoized controls a stable search handler. The row window changes as I scroll.”
+5. **3:55–4:50** In a fresh session open Network, filter JS, reload the sign-in page, log in, then open Results. Show `SessionApp.jsx` and `App.jsx`. “The workspace and Results now load on demand. Suspense covers the wait. The first visit to Results requires an additional chunk.”
+6. **4:50–6:00** Open the report and point to its measured comparisons. “I separated startup audits from table profiling. The biggest change is the amount of DOM work. The trade-off is extra scrolling logic and retaining the complete dataset in memory.”

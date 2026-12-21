@@ -1,0 +1,202 @@
+{
+  "browser": "151.0.7922.34",
+  "viewport": "1440 × 900",
+  "cpuThrottle": 4,
+  "samples": [
+    {
+      "mountedRows": 19,
+      "documentNodes": 705,
+      "visibleMs": 837.7999999970198,
+      "notesRender": 0,
+      "mountRender": 0,
+      "coldScripts": [
+        "index-C0nIuWyX.js"
+      ],
+      "jsAfterRoute": [
+        "index-C0nIuWyX.js",
+        "App-CLsBPv8Q.js",
+        "plus-DGEpcolC.js",
+        "Results-DSsQCnr7.js"
+      ]
+    },
+    {
+      "mountedRows": 19,
+      "documentNodes": 705,
+      "visibleMs": 803.3999999985099,
+      "notesRender": 0,
+      "mountRender": 0,
+      "coldScripts": [
+        "index-C0nIuWyX.js"
+      ],
+      "jsAfterRoute": [
+        "index-C0nIuWyX.js",
+        "App-CLsBPv8Q.js",
+        "plus-DGEpcolC.js",
+        "Results-DSsQCnr7.js"
+      ]
+    },
+    {
+      "mountedRows": 19,
+      "documentNodes": 839,
+      "visibleMs": 747.8999999985099,
+      "notesRender": 0,
+      "mountRender": 0,
+      "coldScripts": [
+        "index-C0nIuWyX.js"
+      ],
+      "jsAfterRoute": [
+        "index-C0nIuWyX.js",
+        "App-CLsBPv8Q.js",
+        "plus-DGEpcolC.js",
+        "Results-DSsQCnr7.js"
+      ]
+    },
+    {
+      "mountedRows": 19,
+      "documentNodes": 602,
+      "visibleMs": 747.9000000059605,
+      "notesRender": 0,
+      "mountRender": 0,
+      "coldScripts": [
+        "index-C0nIuWyX.js"
+      ],
+      "jsAfterRoute": [
+        "index-C0nIuWyX.js",
+        "App-CLsBPv8Q.js",
+        "plus-DGEpcolC.js",
+        "Results-DSsQCnr7.js"
+      ]
+    },
+    {
+      "mountedRows": 19,
+      "documentNodes": 839,
+      "visibleMs": 814.1999999955297,
+      "notesRender": 0,
+      "mountRender": 0,
+      "coldScripts": [
+        "index-C0nIuWyX.js"
+      ],
+      "jsAfterRoute": [
+        "index-C0nIuWyX.js",
+        "App-CLsBPv8Q.js",
+        "plus-DGEpcolC.js",
+        "Results-DSsQCnr7.js"
+      ]
+    }
+  ],
+  "profile": [
+    {
+      "mountedRows": 19,
+      "documentNodes": 839,
+      "visibleMs": 774.5,
+      "notesRender": 0,
+      "mountRender": 22.30000000447035,
+      "coldScripts": [
+        "index-D77UWykG.js"
+      ],
+      "jsAfterRoute": [
+        "index-D77UWykG.js",
+        "App-rgiAOilu.js",
+        "plus-WyYbZGf_.js",
+        "Results-BRTvxgIs.js"
+      ]
+    },
+    {
+      "mountedRows": 19,
+      "documentNodes": 949,
+      "visibleMs": 941.1999999955297,
+      "notesRender": 0.10000000149011612,
+      "mountRender": 27.799999989569187,
+      "coldScripts": [
+        "index-D77UWykG.js"
+      ],
+      "jsAfterRoute": [
+        "index-D77UWykG.js",
+        "App-rgiAOilu.js",
+        "plus-WyYbZGf_.js",
+        "Results-BRTvxgIs.js"
+      ]
+    },
+    {
+      "mountedRows": 19,
+      "documentNodes": 602,
+      "visibleMs": 902.2999999970198,
+      "notesRender": 0,
+      "mountRender": 58.399999998509884,
+      "coldScripts": [
+        "index-D77UWykG.js"
+      ],
+      "jsAfterRoute": [
+        "index-D77UWykG.js",
+        "App-rgiAOilu.js",
+        "plus-WyYbZGf_.js",
+        "Results-BRTvxgIs.js"
+      ]
+    },
+    {
+      "mountedRows": 19,
+      "documentNodes": 705,
+      "visibleMs": 1844.7000000029802,
+      "notesRender": 0,
+      "mountRender": 39.89999997615814,
+      "coldScripts": [
+        "index-D77UWykG.js"
+      ],
+      "jsAfterRoute": [
+        "index-D77UWykG.js",
+        "App-rgiAOilu.js",
+        "plus-WyYbZGf_.js",
+        "Results-BRTvxgIs.js"
+      ]
+    },
+    {
+      "mountedRows": 19,
+      "documentNodes": 705,
+      "visibleMs": 752.1000000014901,
+      "notesRender": 0,
+      "mountRender": 33.00000000745058,
+      "coldScripts": [
+        "index-D77UWykG.js"
+      ],
+      "jsAfterRoute": [
+        "index-D77UWykG.js",
+        "App-rgiAOilu.js",
+        "plus-WyYbZGf_.js",
+        "Results-BRTvxgIs.js"
+      ]
+    }
+  ],
+  "bundles": {
+    "initial": [
+      {
+        "name": "index-C0nIuWyX.js",
+        "raw": 231718,
+        "gzip": 72363
+      }
+    ],
+    "deferredOnResults": [
+      {
+        "name": "App-CLsBPv8Q.js",
+        "raw": 13758,
+        "gzip": 4274
+      },
+      {
+        "name": "plus-DGEpcolC.js",
+        "raw": 347,
+        "gzip": 255
+      },
+      {
+        "name": "Results-DSsQCnr7.js",
+        "raw": 4555,
+        "gzip": 1774
+      }
+    ]
+  },
+  "median": {
+    "mountedRows": 19,
+    "documentNodes": 705,
+    "visibleMs": 803.3999999985099,
+    "mountRender": 33.00000000745058,
+    "notesRender": 0
+  }
+}
