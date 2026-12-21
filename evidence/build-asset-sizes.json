@@ -1,0 +1,63 @@
+{
+  "baseline": {
+    "javascript": [
+      {
+        "name": "index-IYeoc4nr.js",
+        "raw": 249349,
+        "gzip": 76277
+      }
+    ],
+    "fonts": [
+      {
+        "file": "NotoSans-Bold-BQFlziyr.ttf",
+        "bytes": 515752
+      },
+      {
+        "file": "NotoSans-Regular-DuyeGPRW.ttf",
+        "bytes": 512672
+      },
+      {
+        "file": "Unbounded-BHPQLmif.ttf",
+        "bytes": 778272
+      }
+    ]
+  },
+  "optimized": {
+    "javascript": [
+      {
+        "name": "index-C0nIuWyX.js",
+        "raw": 231718,
+        "gzip": 72363
+      },
+      {
+        "name": "App-CLsBPv8Q.js",
+        "raw": 13758,
+        "gzip": 4274
+      },
+      {
+        "name": "plus-DGEpcolC.js",
+        "raw": 347,
+        "gzip": 255
+      },
+      {
+        "name": "Results-DSsQCnr7.js",
+        "raw": 4555,
+        "gzip": 1774
+      }
+    ],
+    "fonts": [
+      {
+        "file": "NotoSans-Bold-kNaF1ahw.woff2",
+        "bytes": 178072
+      },
+      {
+        "file": "NotoSans-Regular-BpLPvPGO.woff2",
+        "bytes": 179416
+      },
+      {
+        "file": "Unbounded-BV-JXH6V.woff2",
+        "bytes": 260236
+      }
+    ]
+  }
+}

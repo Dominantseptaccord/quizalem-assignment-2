@@ -24,7 +24,8 @@ The package launchers use different hosts so both versions can be signed in at t
 
 ## Evidence and defense
 
-- [Technical report](docs/QuizAlem-Assignment-2-Report.pdf)
+- Technical report in [PDF](docs/QuizAlem-Assignment-2-Report.pdf) and [Word](docs/QuizAlem-Assignment-2-Report.docx)
+- [Report figures and their source files](evidence/report-figures)
 - [Measurement procedures and raw results](docs/MEASUREMENTS.md)
 - [Defense walkthrough](docs/DEMO.md)
 

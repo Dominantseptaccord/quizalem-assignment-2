@@ -1,0 +1,48 @@
+{
+  "signIn": [
+    {
+      "file": "index-C0nIuWyX.js",
+      "startMs": 16.7,
+      "rawBytes": 231718
+    }
+  ],
+  "studentOverview": [
+    {
+      "file": "index-C0nIuWyX.js",
+      "startMs": 16.7,
+      "rawBytes": 231718
+    },
+    {
+      "file": "App-CLsBPv8Q.js",
+      "startMs": 804,
+      "rawBytes": 13758
+    },
+    {
+      "file": "plus-DGEpcolC.js",
+      "startMs": 804.5,
+      "rawBytes": 347
+    }
+  ],
+  "results": [
+    {
+      "file": "index-C0nIuWyX.js",
+      "startMs": 16.7,
+      "rawBytes": 231718
+    },
+    {
+      "file": "App-CLsBPv8Q.js",
+      "startMs": 804,
+      "rawBytes": 13758
+    },
+    {
+      "file": "plus-DGEpcolC.js",
+      "startMs": 804.5,
+      "rawBytes": 347
+    },
+    {
+      "file": "Results-DSsQCnr7.js",
+      "startMs": 1387.9,
+      "rawBytes": 4555
+    }
+  ]
+}
