@@ -1,18 +1,18 @@
 @font-face {
   font-family: "Noto Sans";
-  src: url("./assets/NotoSans-Regular.ttf") format("truetype");
+  src: url("./assets/NotoSans-Regular.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "Noto Sans";
-  src: url("./assets/NotoSans-Bold.ttf") format("truetype");
+  src: url("./assets/NotoSans-Bold.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: Unbounded;
-  src: url("./assets/Unbounded.ttf") format("truetype");
+  src: url("./assets/Unbounded.woff2") format("woff2");
   font-weight: 400 900;
   font-display: swap;
 }
