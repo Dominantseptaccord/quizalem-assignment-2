@@ -1,9 +1,9 @@
-import { useCallback, useEffect, useState } from 'react';
-import { App } from './App.jsx';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { WorkspaceProvider } from './WorkspaceProvider.jsx';
 import { demoApi } from './demoApi.js';
 import { SignIn } from '../features/profile/Profile.jsx';
-import { Admin } from '../features/admin/Admin.jsx';
+const App = lazy(() => import('./App.jsx').then(module => ({ default: module.App })));
+const Admin = lazy(() => import('../features/admin/Admin.jsx').then(module => ({ default: module.Admin })));
 
 export function SessionApp({ api }) {
   const [session, setSession] = useState(undefined);
@@ -56,6 +56,8 @@ export function SessionApp({ api }) {
 
   return <WorkspaceProvider api={api} session={session} onSessionExpired={expireSession}>
     {error && <p className="notice-error" role="alert">{error}</p>}
-    {session.role === 'admin' ? <Admin onLogout={logout} busy={busy} /> : <App onLogout={logout} busy={busy} />}
+    <Suspense fallback={<main className="sign-in"><p role="status">Loading workspace…</p></main>}>
+      {session.role === 'admin' ? <Admin onLogout={logout} busy={busy} /> : <App onLogout={logout} busy={busy} />}
+    </Suspense>
   </WorkspaceProvider>;
 }

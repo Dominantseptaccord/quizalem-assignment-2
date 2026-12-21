@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Bell, BookOpen, CalendarCheck, ChevronDown, LayoutGrid, LogOut, Settings } from 'lucide-react';
 import { useWorkspace } from './WorkspaceProvider.jsx';
 import { Overview } from '../features/overview/Overview.jsx';
@@ -6,7 +6,7 @@ import { StudyPlan } from '../features/plan/StudyPlan.jsx';
 import { Library } from '../features/library/Library.jsx';
 import { Profile } from '../features/profile/Profile.jsx';
 import { Brand } from '../shared/ui.jsx';
-import { Results } from '../features/results/Results.jsx';
+const Results = lazy(() => import('../features/results/Results.jsx').then(module => ({ default: module.Results })));
 
 const pages = {
   overview: { title: 'Overview', Icon: LayoutGrid, Screen: Overview },
@@ -76,7 +76,11 @@ export function App({ onLogout, busy }) {
           </a>
         </div>
       </header>
-      <main id="main-content" className="content" tabIndex={-1}><Screen /></main>
+      <main id="main-content" className="content" tabIndex={-1}>
+        <Suspense fallback={<p className="panel state-message" role="status">Loading results…</p>}>
+          <Screen />
+        </Suspense>
+      </main>
     </div>
   </div>;
 }
